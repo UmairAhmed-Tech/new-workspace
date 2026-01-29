@@ -1,0 +1,23 @@
+appId: com.appsresort.resume.builder.cv.maker.online
+---
+- launchApp:
+    clearState: true
+- waitForAnimationToEnd: {}
+- tapOn:
+    point: 91%,7%
+- tapOn:
+   text: "Done"
+- waitForAnimationToEnd: {}
+
+
+
+- swipe:
+    from:
+     id: viewPager
+    
+    direction: RIGHT
+    
+
+
+
+

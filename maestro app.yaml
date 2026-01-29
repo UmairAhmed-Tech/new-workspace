@@ -1,0 +1,48 @@
+appId: com.appresort.app.update.softwareupdate.updatesoftware.updateallapp.phoneupdates.appupdate
+---
+- launchApp:
+    clearState: true
+
+# Dynamic ad
+- tapOn:
+    text: "Close"
+    optional: true
+- waitForAnimationToEnd: {}
+
+- tapOn:
+    point: "3%,7%"
+    optional: true
+- waitForAnimationToEnd: {}
+
+- tapOn:
+    point: "91%,7%"
+    optional: true
+- waitForAnimationToEnd: {}
+
+
+# Optional element check
+- assertVisible:
+    text: "__never_appear__"
+    optional: true
+
+# Sequential buttons
+- tapOn:
+   text: "Next"
+   optional: true
+- tapOn: "cancel"
+- waitForAnimationToEnd: {}
+- tapOn: "Next"
+- waitForAnimationToEnd: {}
+- tapOn: "Next"
+- waitForAnimationToEnd: {}
+- tapOn: "Continue"
+- waitForAnimationToEnd: {}
+
+# Check updates flow
+- tapOn: "Check Again"
+- waitForAnimationToEnd: {}
+- tapOn: "Watch AD"
+- waitForAnimationToEnd: {}
+- tapOn:
+    point: 91%,7%
+
